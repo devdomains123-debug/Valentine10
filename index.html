@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine 💖</title>
+
+  <style>
+    body {
+      background: #ffe6f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 30px;
+    }
+
+    img {
+      width: 260px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #ff4d88;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 15px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: #ff4d88;
+      color: white;
+    }
+
+    #no {
+      background: #cccccc;
+    }
+
+    #love {
+      display: none;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <img src="cuddle.jpg" alt="Cute cats cuddling">
+
+  <h1>Will you be my Valentine? 💘</h1>
+
+  <div id="buttons">
+    <button id="yes" onclick="sayYes()">Yes</button>
+    <button id="no" onclick="moveNo()">No</button>
+  </div>
+
+  <div id="love">
+    <h1>I love you ❤️</h1>
+    <p>You mean the world to me.</p>
+  </div>
+
+  <audio id="music">
+    <source src="golden-brown.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function sayYes() {
+      document.getElementById("buttons").style.display = "none";
+      document.getElementById("love").style.display = "block";
+      document.getElementById("music").play();
+    }
+
+    function moveNo() {
+      const no = document.getElementById("no");
+      no.style.position = "absolute";
+      no.style.left = Math.random() * 80 + "vw";
+      no.style.top = Math.random() * 80 + "vh";
+    }
+  </script>
+
+</body>
+</html>
